@@ -1,0 +1,14 @@
+# Virtual environment (each person creates their own)
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# SQLite database file (created automatically by the app; each person has their own)
+*.db
+
+# Streamlit / VS Code personal settings
+.streamlit/secrets.toml
+.vscode/

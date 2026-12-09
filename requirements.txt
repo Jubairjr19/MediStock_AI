@@ -1,0 +1,11 @@
+# MediStock AI - Python packages
+# Install with:  pip install -r requirements.txt
+# Versions are pinned so both team members get exactly the same packages.
+# sqlite3 and csv are NOT listed here because they are built into Python.
+
+streamlit==1.68.0      # web user interface
+pandas==3.0.5          # tables (DataFrames), CSV reading, date handling
+numpy==2.5.3           # fast number calculations
+scikit-learn==1.9.1    # Linear Regression and Random Forest
+matplotlib==3.11.2     # charts
+pytest==9.1.1          # automated tests

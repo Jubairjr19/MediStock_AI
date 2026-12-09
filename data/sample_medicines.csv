@@ -1,0 +1,10 @@
+medicine_id,medicine_name,category,supplier_lead_time_days,safety_stock_units,unit_price,notes
+MED001,Paracetamol 500mg Tablet (strip),Analgesic,3,100,12.0,FICTIONAL sample medicine for demonstration
+MED002,Oral Rehydration Salts (sachet),Electrolyte,5,50,6.0,FICTIONAL sample medicine for demonstration
+MED003,Cetirizine 10mg Tablet (strip),Antihistamine,4,60,30.0,FICTIONAL sample medicine for demonstration
+MED004,Omeprazole 20mg Capsule (strip),Antacid,5,60,50.0,FICTIONAL sample medicine for demonstration
+MED005,Amoxicillin 500mg Capsule (strip),Antibiotic,7,40,90.0,FICTIONAL sample medicine for demonstration
+MED006,Metformin 500mg Tablet (strip),Antidiabetic,5,80,45.0,FICTIONAL sample medicine for demonstration
+MED007,Salbutamol Inhaler,Respiratory,10,15,250.0,FICTIONAL sample medicine for demonstration
+MED008,Cough Syrup 100ml (bottle),Respiratory,6,40,85.0,FICTIONAL sample medicine for demonstration
+MED009,Vitamin D3 1000 IU Tablet (strip),Supplement,7,10,120.0,FICTIONAL sample medicine for demonstration

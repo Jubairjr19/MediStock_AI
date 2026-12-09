@@ -1,0 +1,32 @@
+# MediStock AI visual theme (colours explained in modules/theme.py)
+[theme]
+base = "light"
+primaryColor = "#16324F"              # navy: main buttons, selected widgets
+backgroundColor = "#F5F7FA"           # very light grey page
+secondaryBackgroundColor = "#FFFFFF"  # white inputs and cards
+textColor = "#1F2937"                 # dark navy text
+borderColor = "#D7DEE7"
+showWidgetBorder = true
+baseRadius = "10px"
+linkColor = "#0F766E"
+font = "'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif"
+headingFontWeights = [700, 700, 700, 600, 600, 600]
+dataframeHeaderBackgroundColor = "#EEF3F8"
+greenColor = "#15803D"                # healthy / OK
+orangeColor = "#B45309"               # warning
+yellowColor = "#B45309"               # warning
+redColor = "#B91C1C"                  # critical / expired
+blueColor = "#0F766E"                 # information and AI (teal)
+
+[theme.sidebar]
+backgroundColor = "#16324F"           # navy sidebar
+secondaryBackgroundColor = "#1E4268"
+textColor = "#E8F0F7"
+primaryColor = "#14B8A6"              # teal highlight for the current page
+borderColor = "#2B5580"
+
+[client]
+toolbarMode = "minimal"               # hide developer menu items (e.g. "Deploy")
+
+[browser]
+gatherUsageStats = false
