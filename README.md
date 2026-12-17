@@ -2,7 +2,7 @@
 
 **AI-Based Medicine Demand Forecasting and Expiry-Aware Inventory Management System**
 
-Metropolitan University · Department of CSE · Artificial Intelligence Lab (CSE 422) · 
+Metropolitan University · Department of CSE · Artificial Intelligence Lab Academic Project (CSE 422) · 
 Project Team Members: **Iqtidar Rashid Mahi** (241-115-243) · **Md. Jubair Hossain** (241-115-247)
 
 MediStock AI is a local Python + Streamlit application for a small pharmacy. It keeps medicines, sales and
