@@ -1,6 +1,6 @@
-# MediStock AI
+# MediStock_AI
 
-**AI-Based Medicine Demand Forecasting and Expiry-Aware Inventory Management System**
+**AI-Based Medicine Demand Forecasting and Expiry-Aware Inventory Management System.**
 
 Metropolitan University · Department of CSE · Artificial Intelligence Lab Academic Project (CSE 422) · 
 Project Team Members: **Iqtidar Rashid Mahi** (241-115-243) · **Md. Jubair Hossain** (241-115-247)
